@@ -48,6 +48,8 @@ python scripts/design/03_qpcr_analysis.py --demo
 
 ## 引用与许可
 
+**DOI（概念，所有版本通用）**：[10.5281/zenodo.23586529](https://doi.org/10.5281/zenodo.23586529)
+
 - 代码：MIT（见仓库 `LICENSE`）
 - 第三方技能与配色：许可见 `third_party/NOTICE.md`
 - 引用格式见 `CITATION.cff`
