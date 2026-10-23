@@ -1,1 +1,54 @@
-Welcome to the Rice-skills wiki!
+# Rice-skills Wiki
+
+**开源的水稻核心组学 + 育种分析技能库** — 18 个分析模块、91 个 R/Python 脚本、541 个精选 agent 技能，MIT 许可。
+
+- 仓库：[shuke-bio/Rice-skills](https://github.com/shuke-bio/Rice-skills)
+- 最新版本：**v3.3.8**
+- 适用：水稻研究者、育种团队、组学入门者；支持 WorkBuddy / DeepSeek Harness / Codex / Claude Code 等 agent
+
+## 快速开始
+
+```bash
+# 方式 A：skills CLI
+npx skills add shuke-bio/Rice-skills --skill rice-skills --yes --copy
+
+# 方式 B：git clone
+git clone https://github.com/shuke-bio/Rice-skills.git
+cd Rice-skills
+conda env create -f environment.yml && conda activate rice-skills
+
+# 方式 C：把仓库链接发给你的 agent，说“安装 rice 技能”
+```
+
+装好后先跑一个自检：
+
+```bash
+Rscript scripts/gwas/09_multilocus_qtn.R --demo
+python scripts/design/03_qpcr_analysis.py --demo
+```
+
+## 工作流（推荐）
+
+1. **说需求**：告诉我数据类型、设计、样本量、目标；
+2. **出方案**：生成分析步骤 + 图形方案（PDF/TIFF/PNG，300 dpi）；
+3. **你确认**：确认后写入 `approval.json`；
+4. **体检依赖**：缺 R/Python 包会先列清单，经你同意再安装；
+5. **执行**：先 `--demo` 验证环境，再上真实数据。
+
+详见 [[Decision-Layer]]。
+
+## 导航
+
+- [[Installation]] — 三种安装方式、Windows 环境、依赖体检
+- [[Modules]] — 18 个模块与脚本清单
+- [[Decision-Layer]] — 分析/图形方案确认、依赖闸门
+- [[Usage-Examples]] — 常用指令示例
+- [[FAQ]] — 常见问题
+- [[Contributing]] — 反馈与贡献
+
+## 引用与许可
+
+- 代码：MIT（见仓库 `LICENSE`）
+- 第三方技能与配色：许可见 `third_party/NOTICE.md`
+- 引用格式见 `CITATION.cff`
+- 示例数据为程序生成的演示数据，仅用于流程验证，不作生物学结论
