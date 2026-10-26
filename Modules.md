@@ -1,6 +1,6 @@
 # 模块与脚本
 
-**18 个分析模块 · 91 个 R/Python 脚本**（全部位于 `scripts/`）。
+**18 个分析模块 · 130 个 R/Python 脚本 + 23 个 shell 封装**（全部位于 `scripts/`）。
 
 | # | 模块 | 主要脚本 | 关键能力 |
 |---|---|---|---|
@@ -41,3 +41,15 @@ Rscript scripts/gwas/03_association.R ... --engine gapit --model CMLM
 - 默认输出 **PDF / TIFF / PNG**，300 dpi；
 - 共享调色板 `config/nature_palette.json`（12 色分类 / 5 色分组 / 7 色发散 / 6 色连续 + 语义色）；
 - 另有 229 + 32 + 15 套离散配色与 133 套连续色图（`third_party/`）。
+
+## v3.4–v3.12 新增脚本（节选）
+
+| 模块 | 新增 |
+|---|---|
+| 转录组 | `00_fastq_counts.sh` · `08_tf_prioritize.py` · `09_dtu.py` · `10_ssgsea.R` · `11_batch_timecourse.R` |
+| 代谢组 | `08_mgwas.R` · `09_annotate.py` · `10_sirius.sh` · `11_gemma_mgwas.sh` |
+| GWAS/QTL | `06_twas.R`（--ld）· `07_mr.R`（--presso）· `08_finemap_susie.R` · `10_qtl_epistasis.R` · `11_bsa_ed_sl.py` · `12_fusion_weights.R` · `13_cim.R` · `12_kmer_gwas.py` · `13_burden_test.py` · `14_mtag.py` |
+| 单细胞/空间 | `02_integration_annotation.py` · `03_cell_communication.py` · `04_scvi_cellchat.py` · `02_deconvolution.py` · `03_cell2location.py` |
+| 基因组/表观 | `07_t2t_qc.sh` · `08_graph_genotype.sh` · `09_graph_visualize.sh` · `10_phg.sh` · `07_deepvariant.sh` · `08_phasing.sh` · `05_archr_signac.R` |
+| 蛋白/表型 | `06_ptm_ppi.py` · `07_alphafold.py` · `09_dl_gs.py` · `10_temporal_gwas.py` · `11_multitrait_gs.R` |
+| 设计/工程 | `05_base_prime_edit.py` · `06_edit_efficiency.py` · `export_workflow.py` · `benchmark_suite.py` · `hpc_submit.py` · `build_skill_import.py` |

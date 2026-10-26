@@ -1,10 +1,19 @@
 # Rice-skills Wiki
 
-**开源的水稻核心组学 + 育种分析技能库** — 18 个分析模块、91 个 R/Python 脚本、541 个精选 agent 技能，MIT 许可。
+**开源的水稻核心组学 + 育种分析技能库** — 18 个分析模块、130 个 R/Python 脚本 + 23 个 shell 封装、541 个精选 agent 技能，MIT 许可。
 
 - 仓库：[shuke-bio/Rice-skills](https://github.com/shuke-bio/Rice-skills)
-- 最新版本：**v3.3.8**
+- 最新版本：**v3.12.0**
 - 适用：水稻研究者、育种团队、组学入门者；支持 WorkBuddy / DeepSeek Harness / Codex / Claude Code 等 agent
+
+
+## 新增能力（v3.4–v3.12）
+
+- **因果推断**：TWAS（支持 LD）、两样本 MR（+MR-PRESSO）、fine-mapping（SuSiE/ABF）、mGWAS、k-mer GWAS、rare-variant burden、QTL 上位性、FUSION 权重、CIM、MTAG 计划
+- **单细胞/空间**：整合与注释、配体-受体通讯、scVI/CellChat、NNLS 反卷积、cell2location/COMMOT
+- **基因组**：T2T QC、vg/PanGenie 图基因型、PHG、DeepVariant/定相、SV/CNV、iHS/CLR+Dsuite、Hi-C、scATAC
+- **编辑设计**：碱基/先导编辑、编辑效率排序、全基因组脱靶
+- **工程**：CI、基准套件、Nextflow/Snakemake 导出、HPC 提交、导入构建
 
 ## 快速开始
 
