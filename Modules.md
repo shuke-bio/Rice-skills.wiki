@@ -1,6 +1,6 @@
 # 模块与脚本
 
-**18 个分析模块 · 130 个 R/Python 脚本 + 23 个 shell 封装**（全部位于 `scripts/`）。
+**18 个分析模块 · 133 个 R/Python 脚本 + 25 个 shell 封装**（全部位于 `scripts/`）。
 
 | # | 模块 | 主要脚本 | 关键能力 |
 |---|---|---|---|
@@ -53,3 +53,12 @@ Rscript scripts/gwas/03_association.R ... --engine gapit --model CMLM
 | 基因组/表观 | `07_t2t_qc.sh` · `08_graph_genotype.sh` · `09_graph_visualize.sh` · `10_phg.sh` · `07_deepvariant.sh` · `08_phasing.sh` · `05_archr_signac.R` |
 | 蛋白/表型 | `06_ptm_ppi.py` · `07_alphafold.py` · `09_dl_gs.py` · `10_temporal_gwas.py` · `11_multitrait_gs.R` |
 | 设计/工程 | `05_base_prime_edit.py` · `06_edit_efficiency.py` · `export_workflow.py` · `benchmark_suite.py` · `hpc_submit.py` · `build_skill_import.py` |
+
+## v3.13.0 新增
+
+| 模块 | 新增 |
+|---|---|
+| GWAS | `15_kmeria.sh`（官方 KMERIA） |
+| 单细胞 | `05_rsta_map.py`（RSTA marker 注释） |
+| 泛基因组 | `11_wild_rice_pav.py`（野生/栽培 PAV）· `12_gratools.sh`（GraTools） |
+| 表型/育种 | `12_impute_gs.py`（低密度填充基线） |

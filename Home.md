@@ -1,9 +1,9 @@
 # Rice-skills Wiki
 
-**开源的水稻核心组学 + 育种分析技能库** — 18 个分析模块、130 个 R/Python 脚本 + 23 个 shell 封装、541 个精选 agent 技能，MIT 许可。
+**开源的水稻核心组学 + 育种分析技能库** — 18 个分析模块、133 个 R/Python 脚本 + 25 个 shell 封装、541 个精选 agent 技能，MIT 许可。
 
 - 仓库：[shuke-bio/Rice-skills](https://github.com/shuke-bio/Rice-skills)
-- 最新版本：**v3.12.0**
+- 最新版本：**v3.13.0**
 - 适用：水稻研究者、育种团队、组学入门者；支持 WorkBuddy / DeepSeek Harness / Codex / Claude Code 等 agent
 
 
@@ -14,6 +14,15 @@
 - **基因组**：T2T QC、vg/PanGenie 图基因型、PHG、DeepVariant/定相、SV/CNV、iHS/CLR+Dsuite、Hi-C、scATAC
 - **编辑设计**：碱基/先导编辑、编辑效率排序、全基因组脱靶
 - **工程**：CI、基准套件、Nextflow/Snakemake 导出、HPC 提交、导入构建
+
+
+## v3.13.0 文献驱动更新（2026-11）
+
+- **KMERIA**：`gwas/15_kmeria.sh` 封装官方 k-mer GWAS（多倍体剂量、图定位）。
+- **RSTA / RICE scGPT**：`single_cell/05_rsta_map.py` 用 119 细胞类型 marker 注释，另生成 scGPT 计划。
+- **野生-栽培稻泛基因组**：`pangenome/11_wild_rice_pav.py` 比较 PAV/CNV 与组特异基因。
+- **GraTools**：`pangenome/12_gratools.sh` 计算 core/dispensable 与亚种特异节点。
+- **GS-Impute**：`phenomics/12_impute_gs.py` 提供 KNN 基线与外部填充计划。
 
 ## 快速开始
 
