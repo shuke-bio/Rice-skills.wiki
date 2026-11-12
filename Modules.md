@@ -1,6 +1,6 @@
 # 模块与脚本
 
-**18 个分析模块 · 133 个 R/Python 脚本 + 25 个 shell 封装**（全部位于 `scripts/`）。
+**18 个分析模块 · 136 个 R/Python 脚本 + 26 个 shell 封装**（全部位于 `scripts/`）。
 
 | # | 模块 | 主要脚本 | 关键能力 |
 |---|---|---|---|
@@ -62,3 +62,12 @@ Rscript scripts/gwas/03_association.R ... --engine gapit --model CMLM
 | 单细胞 | `05_rsta_map.py`（RSTA marker 注释） |
 | 泛基因组 | `11_wild_rice_pav.py`（野生/栽培 PAV）· `12_gratools.sh`（GraTools） |
 | 表型/育种 | `12_impute_gs.py`（低密度填充基线） |
+
+## v3.14.0 新增
+
+| 模块 | 新增 |
+|---|---|
+| GWAS | `16_genobridge.sh`（GenoBridge） |
+| QTL | `14_panvar.R`（panvaR） |
+| 空间 | `04_cellart.py`（CellART） |
+| 单细胞 | `06_rankmap.R`（RankMap） |

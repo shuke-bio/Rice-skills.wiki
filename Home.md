@@ -1,9 +1,9 @@
 # Rice-skills Wiki
 
-**开源的水稻核心组学 + 育种分析技能库** — 18 个分析模块、133 个 R/Python 脚本 + 25 个 shell 封装、541 个精选 agent 技能，MIT 许可。
+**开源的水稻核心组学 + 育种分析技能库** — 18 个分析模块、136 个 R/Python 脚本 + 26 个 shell 封装、541 个精选 agent 技能，MIT 许可。
 
 - 仓库：[shuke-bio/Rice-skills](https://github.com/shuke-bio/Rice-skills)
-- 最新版本：**v3.13.0**
+- 最新版本：**v3.14.0**
 - 适用：水稻研究者、育种团队、组学入门者；支持 WorkBuddy / DeepSeek Harness / Codex / Claude Code 等 agent
 
 
@@ -23,6 +23,14 @@
 - **野生-栽培稻泛基因组**：`pangenome/11_wild_rice_pav.py` 比较 PAV/CNV 与组特异基因。
 - **GraTools**：`pangenome/12_gratools.sh` 计算 core/dispensable 与亚种特异节点。
 - **GS-Impute**：`phenomics/12_impute_gs.py` 提供 KNN 基线与外部填充计划。
+
+
+## v3.14.0 新增（2026-11）
+
+- **GenoBridge**：`gwas/16_genobridge.sh`，预测力门控 GWAS（Apache-2.0，Linux）。
+- **panvaR**：`qtl/14_panvar.R`，GWAS 峰区 fine-mapping 与候选基因可视化（预印本，GPL-3.0）。
+- **CellART**：`spatial/04_cellart.py`，Xenium 细胞分割 + 类型注释（MIT，GPU）。
+- **RankMap**：`single_cell/06_rankmap.R`，秩特征 + 弹性网参考映射（GPL-3.0）。
 
 ## 快速开始
 
