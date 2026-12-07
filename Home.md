@@ -3,7 +3,7 @@
 **开源的水稻核心组学 + 育种分析技能库** — 18 个分析模块、137 个 R/Python 脚本 + 26 个 shell 封装、541 个精选 agent 技能，MIT 许可。
 
 - 仓库：[shuke-bio/Rice-skills](https://github.com/shuke-bio/Rice-skills)
-- 最新版本：**v3.16.0**
+- 最新版本：**v3.16.1**
 - 适用：水稻研究者、育种团队、组学入门者；支持 WorkBuddy / DeepSeek Harness / Codex / Claude Code 等 agent
 
 
@@ -62,6 +62,13 @@
 - 无 R/Python/conda：`install/bootstrap.sh`（macOS/Linux）或 `install/bootstrap.ps1`（Windows）。
 - 私有 Miniforge 运行时，无需管理员，不改永久 PATH；自动创建 `rice-skills` 环境。
 - `--check` 只检测；默认下载前确认；分析脚本不会静默安装。
+
+
+## v3.16.1 复用现有 R/Python（2026-12）
+
+- `bootstrap.sh --use-system` / `bootstrap.ps1 -UseSystem`：已有 R >= 4.3 + Python >= 3.10 时复用，不装 Miniforge。
+- 创建 `.rice-venv`，用 `install/install_r_deps.R` 补 R 包。
+- 默认仍有 conda 用 conda；没有则装私有 Miniforge，避免误改系统环境。
 
 ## 快速开始
 
