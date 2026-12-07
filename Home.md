@@ -1,9 +1,9 @@
 # Rice-skills Wiki
 
-**开源的水稻核心组学 + 育种分析技能库** — 18 个分析模块、136 个 R/Python 脚本 + 26 个 shell 封装、541 个精选 agent 技能，MIT 许可。
+**开源的水稻核心组学 + 育种分析技能库** — 18 个分析模块、137 个 R/Python 脚本 + 26 个 shell 封装、541 个精选 agent 技能，MIT 许可。
 
 - 仓库：[shuke-bio/Rice-skills](https://github.com/shuke-bio/Rice-skills)
-- 最新版本：**v3.14.0**
+- 最新版本：**v3.15.0**
 - 适用：水稻研究者、育种团队、组学入门者；支持 WorkBuddy / DeepSeek Harness / Codex / Claude Code 等 agent
 
 
@@ -31,6 +31,15 @@
 - **panvaR**：`qtl/14_panvar.R`，GWAS 峰区 fine-mapping 与候选基因可视化（预印本，GPL-3.0）。
 - **CellART**：`spatial/04_cellart.py`，Xenium 细胞分割 + 类型注释（MIT，GPU）。
 - **RankMap**：`single_cell/06_rankmap.R`，秩特征 + 弹性网参考映射（GPL-3.0）。
+
+
+## v3.15.0 期刊绘图更新（2026-12）
+
+- 期刊规格：`NG`/`NC`（89/183 mm，5–7 pt）、`PBJ`/`NP`/`JIPB`/`TPJ`/`PCE`（80/169 mm，8 pt）、`PC`/`PP`（88/180 mm，8 pt）。
+- `config/plot_presets.json`：8 套色板 + 11 类图型配色。
+- `scripts/utils/palette_picker.py`：HTML 预览、弹窗逐色选择、参考图提取配色。
+- R 端 `source(plot_theme.R)` 后自动应用期刊主题；Python 端 `setup_nature_style()` 支持 style/plot_type。
+- 说明：主题解决尺寸/字体/线宽/配色底线；多面板、统计标注、图注仍需按数据调整。
 
 ## 快速开始
 
