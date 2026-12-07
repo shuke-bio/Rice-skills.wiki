@@ -3,7 +3,7 @@
 **开源的水稻核心组学 + 育种分析技能库** — 18 个分析模块、137 个 R/Python 脚本 + 26 个 shell 封装、541 个精选 agent 技能，MIT 许可。
 
 - 仓库：[shuke-bio/Rice-skills](https://github.com/shuke-bio/Rice-skills)
-- 最新版本：**v3.15.0**
+- 最新版本：**v3.15.1**
 - 适用：水稻研究者、育种团队、组学入门者；支持 WorkBuddy / DeepSeek Harness / Codex / Claude Code 等 agent
 
 
@@ -40,6 +40,14 @@
 - `scripts/utils/palette_picker.py`：HTML 预览、弹窗逐色选择、参考图提取配色。
 - R 端 `source(plot_theme.R)` 后自动应用期刊主题；Python 端 `setup_nature_style()` 支持 style/plot_type。
 - 说明：主题解决尺寸/字体/线宽/配色底线；多面板、统计标注、图注仍需按数据调整。
+
+
+## v3.15.1 配色目录接入（2026-12）
+
+- `config/palette_catalog.json`：276 套分类色板（colors 229 / ltc 32 / ggpubfigs 15）+ 133 张连续色图。
+- `palette_picker.py --list` 显示数量；`--preset <catalog-key>` 直接选用。
+- R/Python 主题支持目录键；`RICE_PLOT_PRESET` / `RICE_PLOT_STYLE` 设置一次即可全局生效。
+- 8 套内置色板是默认精选，276 套是可选库，不会自动随机使用。
 
 ## 快速开始
 
